@@ -22,8 +22,8 @@ PRODUCT_MODEL := CPH2767
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi_64-user 16 BP2A.250605.015 1786365503047 release-keys" \
-    BuildFingerprint=OnePlus/CPH2767IN/OP612DL1:16/BP2A.250605.015/B.R4T3.266e8a6-136672-136670:user/release-keys \
+    BuildDesc="qssi_64-user 17 CP2A.260605.016 1793803937232 release-keys" \
+    BuildFingerprint=OnePlus/CPH2769/OP612DL1:17/CP2A.260605.016/B.R4T3.219256d_53b128_505b2f:user/release-keys \
     DeviceName=OP612DL1 \
     DeviceProduct=CPH2767 \
     SystemDevice=OP612DL1 \
