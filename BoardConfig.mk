@@ -32,3 +32,6 @@ TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
 
 # Include the proprietary files BoardConfig.
 include vendor/oneplus/macan/BoardConfigVendor.mk
+
+# Include MindTheGapps
+-include vendor/gapps/arm64/BoardConfigVendor.mk
